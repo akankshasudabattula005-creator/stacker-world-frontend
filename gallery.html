@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Stacker World</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="page-shell">
+
+    <nav class="navbar">
+      <div class="brand" onclick="goTo('index.html')">Stacker World</div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" onclick="clearLockUI()">Home</a>
+        <a href="features.html" onclick="clearLockUI()">Features</a>
+        <a href="gallery.html" class="active" onclick="clearLockUI()">Projects</a>
+        <a href="builder.html" onclick="clearLockUI()">AI Paths</a>
+        <a href="#" onclick="goToDashboard(event)">Dashboard</a>
+        <a href="login.html" id="authNavLink">Login</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="section-head">
+          <p class="section-tag">Approved work</p>
+          <h2>Campus project gallery</h2>
+          <p>
+            Discover approved student projects across categories, technologies, and innovation areas.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <select id="galleryFilter" onchange="loadProjects()">
+            <option value="All">All Categories</option>
+            <option>AI/ML</option>
+            <option>Web App</option>
+            <option>Mobile App</option>
+            <option>IoT</option>
+            <option>Cybersecurity</option>
+            <option>Cloud</option>
+            <option>Research</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="cards" id="projectList"></div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Stacker World · Browse approved student innovations
+    </footer>
+
+  </div>
+
+  <div id="overlayBlur" class="overlay hidden"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

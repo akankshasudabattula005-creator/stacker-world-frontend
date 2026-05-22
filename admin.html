@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>
+    Admin Panel | Stacker World
+  </title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <div class="page-shell">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+      <div class="brand" onclick="goTo('index.html')">
+        Stacker World
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+
+        <a href="index.html" onclick="clearLockUI()">
+          Home
+        </a>
+
+        <a href="features.html" onclick="clearLockUI()">
+          Features
+        </a>
+
+        <a href="gallery.html" onclick="clearLockUI()">
+          Projects
+        </a>
+
+        <a href="builder.html" onclick="clearLockUI()">
+          AI Paths
+        </a>
+
+        <a href="dashboard.html" onclick="clearLockUI()">
+          Dashboard
+        </a>
+
+        <a href="login.html" id="authNavLink">
+          Login
+        </a>
+
+      </div>
+
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+
+      <section class="section">
+
+        <div class="section-head left">
+
+          <p class="section-tag">
+            Admin management
+          </p>
+
+          <h2>
+            Project review dashboard
+          </h2>
+
+          <p>
+            Review project submissions, approve innovative work,
+            and maintain platform quality standards.
+          </p>
+
+        </div>
+
+        <!-- STATS -->
+        <div class="dashboard-stats">
+
+          <div class="stat-card">
+            <h3 id="adminTotalCount">0</h3>
+            <p>Total Projects</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 id="adminPendingCount">0</h3>
+            <p>Pending</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 id="adminApprovedCount">0</h3>
+            <p>Approved</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 id="adminRejectedCount">0</h3>
+            <p>Rejected</p>
+          </div>
+
+        </div>
+
+        <!-- FILTER -->
+        <div class="toolbar">
+
+          <select id="adminFilter" onchange="loadAdmin()">
+
+            <option value="All">
+              All Projects
+            </option>
+
+            <option value="pending">
+              Pending
+            </option>
+
+            <option value="approved">
+              Approved
+            </option>
+
+            <option value="rejected">
+              Rejected
+            </option>
+
+          </select>
+
+        </div>
+
+        <!-- LIST -->
+        <div class="cards" id="adminList"></div>
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2026 Stacker World · Admin moderation panel
+    </footer>
+
+  </div>
+
+  <!-- BLUR -->
+  <div id="overlayBlur" class="overlay hidden"></div>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

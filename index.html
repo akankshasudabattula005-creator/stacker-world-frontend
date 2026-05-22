@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stacker World | Smart Campus Innovation Hub</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+</head>
+
+<body>
+
+<div id="overlayBlur" class="overlay hidden"></div>
+
+<div class="page-shell">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="brand" onclick="goTo('index.html')">Stacker World</div>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="gallery.html">Projects</a>
+      <a href="builder.html">AI Paths</a>
+      <a href="#" onclick="goToDashboard(event)">Dashboard</a>
+
+      <!-- 🔥 LOGIN / LOGOUT -->
+      <a href="login.html" id="authNavLink">Login</a>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero hero-home">
+      <div class="hero-grid">
+
+        <!-- LEFT SIDE (ROBOT) -->
+        <div class="robot-side">
+          <div class="robot-aura"></div>
+
+          <div class="robot-wrap">
+            <canvas id="threeCanvas"></canvas>
+
+            <!-- fallback -->
+           <div class="robot-fallback" id="robotFallback" aria-hidden="true">
+  <div class="robot-head">
+    <span class="eye"></span>
+    <span class="eye"></span>
+  </div>
+
+  <div class="robot-body">
+    <div class="body-core"></div>
+  </div>
+
+  <div class="robot-arms">
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="robot-legs">
+    <span></span>
+    <span></span>
+  </div>
+</div>
+
+            <div class="platform-glow"></div>
+            <div class="platform-ring"></div>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="hero-text">
+          <p class="hero-tag">Future-ready student innovation platform</p>
+
+          <h1>Smart Campus<br>Innovation Hub</h1>
+
+          <p class="hero-sub">
+            Submit and explore innovative student projects, discover career guidance,
+            and build a stronger campus innovation ecosystem.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="goTo('login.html')">Get Started</button>
+            <button class="btn btn-secondary" onclick="goTo('gallery.html')">Explore Projects</button>
+          </div>
+
+          <div class="hero-mini-stats">
+            <div class="mini-stat">
+              <strong id="approvedCountHome">0</strong>
+              <span>Approved Projects</span>
+            </div>
+
+            <div class="mini-stat">
+              <strong id="careerPathCountHome">0</strong>
+<span>Career Paths</span>
+            </div>
+
+            <div class="mini-stat">
+              <strong>Campus</strong>
+              <span>Ready Platform</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section">
+      <div class="section-head">
+        <p class="section-tag">Platform highlights</p>
+        <h2>What you can do here</h2>
+        <p>
+          This platform is designed for students and admins to collaborate efficiently.
+        </p>
+      </div>
+
+      <div class="cards feature-grid">
+
+        <div class="card feature-card">
+          <div class="card-icon">📤</div>
+          <h3>Submit Project</h3>
+          <p>Submit ideas, prototypes, and innovations.</p>
+          <button onclick="protectedGoTo('submit.html')">Open</button>
+        </div>
+
+        <div class="card feature-card">
+          <div class="card-icon">🔍</div>
+          <h3>Explore Projects</h3>
+          <p>View approved projects across campus.</p>
+          <button onclick="protectedGoTo('gallery.html')">View</button>
+        </div>
+
+        <div class="card feature-card">
+          <div class="card-icon">🧭</div>
+          <h3>AI Career Paths</h3>
+          <p>Explore guided learning paths.</p>
+          <button onclick="protectedGoTo('builder.html')">Explore</button>
+        </div>
+
+        <div class="card feature-card">
+          <div class="card-icon">🛡️</div>
+          <h3>Admin Panel</h3>
+          <p>Review and manage submissions.</p>
+          <button onclick="protectedGoTo('admin.html')">Open</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INFO -->
+    <section class="section section-alt">
+      <div class="section-head">
+        <p class="section-tag">Why it matters</p>
+        <h2>Built for real campus usage</h2>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <h3>For Students</h3>
+          <p>Showcase work and build credibility.</p>
+        </div>
+
+        <div class="info-box">
+          <h3>For Faculty</h3>
+          <p>Review and encourage innovation.</p>
+        </div>
+
+        <div class="info-box">
+          <h3>For Campus</h3>
+          <p>Create a structured innovation ecosystem.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Stacker World · Smart Campus Innovation Hub
+  </footer>
+
+</div>
+
+<!-- SCRIPTS -->
+<script src="js/script.js"></script>
+
+<!-- 🔥 LOGIN → LOGOUT FIX -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  seedData();
+  updateNavbar();      // ← was updateNav, fix this
+  updateHomeStats();
+});
+</script>
+
+</body>
+</html>

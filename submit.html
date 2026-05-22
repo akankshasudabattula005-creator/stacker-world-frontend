@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit Project | Stacker World</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="page-shell">
+
+    <nav class="navbar">
+      <div class="brand" onclick="goTo('index.html')">Stacker World</div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" onclick="clearLockUI()">Home</a>
+        <a href="features.html" onclick="clearLockUI()">Features</a>
+        <a href="gallery.html" onclick="clearLockUI()">Projects</a>
+        <a href="builder.html" onclick="clearLockUI()">AI Paths</a>
+        <a href="#" onclick="goToDashboard(event)">Dashboard</a>
+        <a href="login.html" id="authNavLink">Login</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+        <div class="section-head">
+          <p class="section-tag">Project submission</p>
+          <h2>Submit your campus project</h2>
+          <p>
+            Share your innovation with the campus community. Approved submissions will appear in the gallery after admin review.
+          </p>
+        </div>
+
+        <div class="form-panel">
+          <div class="info-box" style="margin-bottom:24px;text-align:left;">
+            <h3>Before you submit</h3>
+            <p>Only logged-in users can submit projects.</p>
+            <p>Please provide clear and accurate project details for faster review.</p>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label>Project Name *</label>
+              <input id="pname" type="text" placeholder="Enter project name" />
+            </div>
+
+            <div class="field">
+              <label>Category *</label>
+              <select id="category">
+                <option value="">Select category</option>
+                <option>AI/ML</option>
+                <option>Web App</option>
+                <option>Mobile App</option>
+                <option>IoT</option>
+                <option>Cybersecurity</option>
+                <option>Cloud</option>
+                <option>Research</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="field field-full">
+              <label>Technology Stack *</label>
+              <input id="tech" type="text" placeholder="Example: Python, React, Firebase" />
+            </div>
+
+            <div class="field">
+              <label>Team Members</label>
+              <input id="teamMembers" type="text" placeholder="Example: John, Asha, Rahul" />
+            </div>
+
+            <div class="field">
+              <label>Faculty Mentor</label>
+              <input id="mentor" type="text" placeholder="Enter faculty mentor name" />
+            </div>
+
+            <div class="field">
+              <label>GitHub Link</label>
+              <input id="githubLink" type="url" placeholder="https://github.com/your-project" />
+            </div>
+
+            <div class="field">
+              <label>Demo Link</label>
+              <input id="demoLink" type="url" placeholder="https://your-demo-link.com" />
+            </div>
+
+            <div class="field field-full">
+              <label>Project File</label>
+              <input id="projectFile" type="file" />
+            </div>
+
+            <div class="field field-full">
+              <label>Project Description *</label>
+              <textarea id="description" rows="6" placeholder="Describe what your project does, the problem it solves, and why it matters."></textarea>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" onclick="submitProject()">Submit Project</button>
+          <div id="submitMessage" class="status-message hidden"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Stacker World · Submit innovation with confidence
+    </footer>
+
+  </div>
+
+  <div id="overlayBlur" class="overlay hidden"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

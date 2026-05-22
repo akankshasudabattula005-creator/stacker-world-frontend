@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>
+    Login | Stacker World
+  </title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+</head>
+
+<body>
+
+  <div class="page-shell">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+      <div class="brand" onclick="goTo('index.html')">
+        Stacker World
+      </div>
+
+      <button class="nav-toggle" id="navToggle">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+
+        <a href="index.html">Home</a>
+
+        <a href="features.html">Features</a>
+
+        <a href="gallery.html">Projects</a>
+
+        <a href="builder.html">AI Paths</a>
+
+        <a href="#" onclick="goToDashboard(event)">
+          Dashboard
+        </a>
+
+        <a href="login.html" class="active">
+          Login
+        </a>
+
+      </div>
+
+    </nav>
+
+    <!-- AUTH -->
+    <main class="auth-page">
+
+      <div class="auth-shell">
+
+        <!-- LEFT -->
+        <div class="auth-side">
+
+          <p class="section-tag">
+            Secure access
+          </p>
+
+          <h1>
+            Welcome to Stacker World
+          </h1>
+
+          <p>
+            Login to submit projects, access dashboards,
+            and explore AI-powered career guidance.
+          </p>
+
+          <div class="auth-tips">
+
+            <div class="tip-box">
+              <h3>Innovation</h3>
+              <p>
+                Showcase your ideas and technical projects.
+              </p>
+            </div>
+
+            <div class="tip-box">
+              <h3>Career Growth</h3>
+              <p>
+                Explore structured career roadmaps and industry paths.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="auth-card">
+
+          <div class="auth-tabs">
+
+            <button class="auth-tab active" id="loginTabBtn" onclick="switchAuthTab('login')">
+              Login
+            </button>
+
+            <button class="auth-tab" id="signupTabBtn" onclick="switchAuthTab('signup')">
+              Sign Up
+            </button>
+
+            <button class="auth-tab" id="resetTabBtn" onclick="switchAuthTab('reset')">
+              Reset
+            </button>
+
+          </div>
+
+          <!-- LOGIN -->
+          <div class="auth-form active" id="loginFormWrap">
+
+            <h2>
+              Login
+            </h2>
+
+            <p class="auth-note">
+              Use your student or admin credentials.
+            </p>
+
+            <label>
+              Username
+            </label>
+
+            <input id="loginUsername" type="text" placeholder="Enter username" />
+
+            <label>
+              Password
+            </label>
+
+            <input id="loginPassword" type="password" placeholder="Enter password" />
+
+            <button class="btn btn-primary full-btn" onclick="loginUser()">
+              Login
+            </button>
+
+          </div>
+
+          <!-- SIGNUP -->
+          <div class="auth-form" id="signupFormWrap">
+
+            <h2>
+              Create Account
+            </h2>
+
+            <p class="auth-note">
+              Register as a student user.
+            </p>
+
+            <label>Full Name</label>
+            <input id="signupName" type="text" placeholder="Enter full name" />
+
+            <label>Email</label>
+            <input id="signupEmail" type="email" placeholder="Enter email" />
+
+            <label>Username</label>
+            <input id="signupUsername" type="text" placeholder="Choose username" />
+
+            <label>Password</label>
+            <input id="signupPassword" type="password" placeholder="Create password" />
+
+            <button class="btn btn-primary full-btn" onclick="signupUser()">
+              Create Account
+            </button>
+
+          </div>
+
+          <!-- RESET -->
+          <div class="auth-form" id="resetFormWrap">
+
+            <h2>
+              Reset Password
+            </h2>
+
+            <p class="auth-note">
+              Update your account password.
+            </p>
+
+            <label>Username</label>
+            <input id="resetUsername" type="text" placeholder="Enter username" />
+
+            <label>New Password</label>
+            <input id="resetPassword" type="password" placeholder="Enter new password" />
+
+            <button class="btn btn-primary full-btn" onclick="resetPassword()">
+              Reset Password
+            </button>
+
+          </div>
+
+          <div id="authMessage" class="status-message hidden"></div>
+
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2026 Stacker World · Secure campus access
+    </footer>
+
+  </div>
+
+  <!-- OVERLAY -->
+  <div id="overlayBlur" class="overlay hidden"></div>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

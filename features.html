@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Features | Stacker World</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <div class="page-shell">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+      <div class="brand" onclick="goTo('index.html')">
+        Stacker World
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        ☰
+      </button>
+
+      <div class="nav-links" id="navLinks">
+
+        <a href="index.html" onclick="clearLockUI()">Home</a>
+
+        <a href="features.html" class="active" onclick="clearLockUI()">
+          Features
+        </a>
+
+        <a href="gallery.html" onclick="clearLockUI()">
+          Projects
+        </a>
+
+        <a href="builder.html" onclick="clearLockUI()">
+          AI Paths
+        </a>
+
+        <a href="#" onclick="goToDashboard(event)">
+          Dashboard
+        </a>
+
+        <a href="login.html" id="authNavLink">
+          Login
+        </a>
+
+      </div>
+
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+
+      <!-- HERO -->
+      <section class="section">
+
+        <div class="section-head">
+
+          <p class="section-tag">
+            Platform capabilities
+          </p>
+
+          <h2>
+            Everything students need in one innovation platform
+          </h2>
+
+          <p>
+            Stacker World helps students showcase projects, discover career paths,
+            collaborate with peers, and build a stronger campus innovation ecosystem.
+          </p>
+
+        </div>
+
+        <!-- FEATURE CARDS -->
+        <div class="cards feature-grid">
+
+          <!-- CARD -->
+          <div class="card feature-card">
+
+            <div class="card-icon">📤</div>
+
+            <h3>Project Submission</h3>
+
+            <p>
+              Students can submit innovative projects with technology stack,
+              GitHub links, mentor details, documentation, and demo links.
+            </p>
+
+          </div>
+
+          <!-- CARD -->
+          <div class="card feature-card">
+
+            <div class="card-icon">🔍</div>
+
+            <h3>Explore Campus Projects</h3>
+
+            <p>
+              Browse approved projects across AI, IoT, Web Development,
+              Cloud, Cybersecurity, and Research domains.
+            </p>
+
+          </div>
+
+          <!-- CARD -->
+          <div class="card feature-card">
+
+            <div class="card-icon">🧠</div>
+
+            <h3>AI Career Guidance</h3>
+
+            <p>
+              Discover structured career paths for AI/ML, Full Stack,
+              Mobile Development, Cloud Engineering, and Cybersecurity.
+            </p>
+
+          </div>
+
+          <!-- CARD -->
+          <div class="card feature-card">
+
+            <div class="card-icon">🛡️</div>
+
+            <h3>Admin Approval System</h3>
+
+            <p>
+              Admins can review, approve, reject, and manage project
+              submissions to maintain platform quality.
+            </p>
+
+          </div>
+
+          <!-- CARD -->
+          <div class="card feature-card">
+
+            <div class="card-icon">📊</div>
+
+            <h3>Student Dashboard</h3>
+
+            <p>
+              Students can track project submissions, approval status,
+              pending reviews, and activity statistics.
+            </p>
+
+          </div>
+
+          <!-- CARD -->
+          <div class="card feature-card">
+
+            <div class="card-icon">🌐</div>
+
+            <h3>Campus Collaboration</h3>
+
+            <p>
+              Encourage innovation, teamwork, mentorship,
+              and knowledge sharing across departments.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- SECOND SECTION -->
+      <section class="section section-alt">
+
+        <div class="section-head">
+
+          <p class="section-tag">
+            Why Stacker World
+          </p>
+
+          <h2>
+            Designed for real campus usage
+          </h2>
+
+          <p>
+            This platform is built with practical usability, clean UI/UX,
+            and scalable architecture suitable for real student communities.
+          </p>
+
+        </div>
+
+        <div class="info-grid">
+
+          <!-- INFO -->
+          <div class="info-box">
+
+            <h3>
+              For Students
+            </h3>
+
+            <p>
+              Showcase your innovation, build your portfolio,
+              and gain visibility for your technical skills.
+            </p>
+
+          </div>
+
+          <!-- INFO -->
+          <div class="info-box">
+
+            <h3>
+              For Faculty
+            </h3>
+
+            <p>
+              Review student innovation, encourage research culture,
+              and mentor impactful projects.
+            </p>
+
+          </div>
+
+          <!-- INFO -->
+          <div class="info-box">
+
+            <h3>
+              For Innovation Cells
+            </h3>
+
+            <p>
+              Build a centralized ecosystem for campus innovation,
+              hackathons, and academic collaboration.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2026 Stacker World · Smart Campus Innovation Platform
+    </footer>
+
+  </div>
+
+  <!-- BLUR OVERLAY -->
+  <div id="overlayBlur" class="overlay hidden"></div>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Stacker World</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="page-shell">
+
+    <nav class="navbar">
+      <div class="brand" onclick="goTo('index.html')">Stacker World</div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="gallery.html">Projects</a>
+        <a href="builder.html">AI Paths</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="login.html" id="authNavLink">Login</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section">
+
+        <div class="section-head left">
+          <p class="section-tag">Your workspace</p>
+
+          <h2 id="welcomeUser">Welcome</h2>
+
+          <p>
+            Manage your project activity, explore campus innovations,
+            and build your direction with career guidance.
+          </p>
+        </div>
+
+        <div class="dashboard-stats">
+
+          <div class="stat-card">
+            <h3 id="userProjectsCount">0</h3>
+            <p>Your Projects</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 id="userApprovedCount">0</h3>
+            <p>Approved</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 id="userPendingCount">0</h3>
+            <p>Pending</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 id="userRejectedCount">0</h3>
+            <p>Rejected</p>
+          </div>
+
+        </div>
+
+        <div class="cards">
+
+          <div class="card quick-card" onclick="goTo('submit.html')">
+            <h3>Submit Project</h3>
+
+            <p>
+              Share a new project idea, prototype,
+              or innovation for campus review.
+            </p>
+          </div>
+
+          <div class="card quick-card" onclick="goTo('gallery.html')">
+            <h3>Explore Projects</h3>
+
+            <p>
+              Browse approved work from other students
+              and discover campus innovation trends.
+            </p>
+          </div>
+
+          <div class="card quick-card" onclick="goTo('builder.html')">
+            <h3>AI Career Paths</h3>
+
+            <p>
+              Choose a career path and get
+              step-by-step learning guidance.
+            </p>
+          </div>
+
+          <div
+            class="card quick-card admin-only"
+            id="adminDashboardCard"
+            onclick="goTo('admin.html')"
+          >
+            <h3>Admin Panel</h3>
+
+            <p>
+              Review submissions, approve strong projects,
+              and manage the platform.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="section-head left top-space">
+          <p class="section-tag">Recent activity</p>
+
+          <h2>Your submitted work</h2>
+
+          <p>
+            Track the review status of your submissions
+            and monitor what has been approved
+            or is still pending.
+          </p>
+        </div>
+
+        <div class="cards" id="userProjectList"></div>
+
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Stacker World · Personal dashboard
+    </footer>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
